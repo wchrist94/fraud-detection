@@ -1,0 +1,10 @@
+# Environments
+venv/
+__pycache__/
+
+# Data and Models
+data/*.csv
+mlruns/
+
+# Environment Variables
+.env
